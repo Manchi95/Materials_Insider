@@ -238,7 +238,7 @@
     <!-- Count Script -->
 
 <script>
-    const COUNTER_KEY = 'materialinsider_How_AI_Is_Discovering_New_Compoundss'; // Unique for this page
+    const COUNTER_KEY = 'materialinsider_How_AI_Is_Discovering_New_Compounds'; // Unique for this page
 
     let timer = null;
     let originalApiValue = 0;
@@ -246,7 +246,7 @@
 
     async function initCounter() {
         try {
-            const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/How-AI-Is-Discovering-New-Compoundss");
+            const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/How-AI-Is-Discovering-New-Compounds");
             if (res.ok) {
                 const data = await res.json();
                 originalApiValue = data.value || 0;
