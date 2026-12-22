@@ -192,14 +192,14 @@
             </style>
 
             <script>
-                const COUNTER_KEY = 'materialinsider_phone_battery_fast_charging';
+                const COUNTER_KEY = 'materialinsider-phone-battery-fast-charging';
                 let timer = null;
                 let originalApiValue = 0;
                 const countEl = document.getElementById('count');
 
                 async function initCounter() {
                     try {
-                        const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/phone_battery_fast_charging");
+                        const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/phone-battery-fast-charging");
                         if (res.ok) {
                             const data = await res.json();
                             originalApiValue = data.value || 0;
