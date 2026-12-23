@@ -55,6 +55,18 @@
 
   <!-- Articles (newest first) -->
   <url>
+    <loc>https://materialinsider.com/articles/261224-spin-ice-magnetic-monopoles.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://materialinsider.com/articles/261223-phone-battery-fast-charging.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://materialinsider.com/articles/261129-the-material-that-learns-ai-new-compounds.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
