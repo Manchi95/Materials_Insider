@@ -192,14 +192,14 @@
             </style>
 
             <script>
-                const COUNTER_KEY = 'materialinsider-spin-ice-magnetic-monopoless';
+                const COUNTER_KEY = 'materialinsider-spin-ice-magnetic-monopoles';
                 let timer = null;
                 let originalApiValue = 0;
                 const countEl = document.getElementById('count');
 
                 async function initCounter() {
                     try {
-                        const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/spin-ice-magnetic-monopoless");
+                        const res = await fetch("https://countapi.mileshilliard.com/api/v1/hit/spin-ice-magnetic-monopoles");
                         if (res.ok) {
                             const data = await res.json();
                             originalApiValue = data.value || 0;
